@@ -1,0 +1,25 @@
+Spring Boot is a Java framework that simplifies building stand-alone Spring applications with embedded Tomcat.
+
+MyBatis is a persistence framework that maps Java methods to SQL statements using XML or annotations.
+
+The @RestController annotation combines @Controller and @ResponseBody so methods return JSON directly.
+
+CORS (Cross-Origin Resource Sharing) is a browser security mechanism that blocks requests between different origins unless the server allows them.
+
+A JWT (JSON Web Token) is a signed, stateless token containing claims such as subject and roles, used for authentication.
+
+BCrypt is a password hashing function designed to be slow and salted, making brute-force attacks difficult.
+
+RBAC (Role-Based Access Control) assigns permissions to roles and roles to users, enabling fine-grained authorization.
+
+Spring Security @PreAuthorize checks authorities before invoking a controller method, e.g. hasRole('ADMIN').
+
+Vue 3 is a progressive JavaScript framework that uses reactive refs and components; Vite is its recommended dev server.
+
+Axios is a promise-based HTTP client used to call REST APIs from the browser.
+
+RAG (Retrieval-Augmented Generation) chunks documents, retrieves relevant chunks for a question, and injects them into the prompt so the model answers from provided material.
+
+Prompt injection is an attack where user input tries to override the system prompt; defenses include limiting input length, stripping instruction markers, and validating output.
+
+GitHub Actions runs CI workflows on push or pull request to build and test code automatically.

@@ -11,4 +11,6 @@ public interface UserMapper {
     List<User> findAll();
     int update(User user);
     int deleteById(Long id);
+    User findByUsername(String username);
+    List<String> findRolesByUserId(Long userId);
 }
