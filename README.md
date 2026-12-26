@@ -1,4 +1,4 @@
-# Team Standards Project Practicum - Main Change
+# Team Standards Project Practicum - Resolved Conflict
 
 Individual skills practicum repository for Experiments 1–5.
 
