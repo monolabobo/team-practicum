@@ -1,0 +1,116 @@
+openapi: 3.0.3
+info:
+  title: User Management API (Experiment 2)
+  description: Verified REST API documentation matching the Spring Boot DemoApplication.
+  version: 1.0.0
+servers:
+  - url: http://localhost:8080
+    description: Local Spring Boot server
+
+paths:
+  /api/users:
+    post:
+      summary: Create a new user
+      operationId: createUser
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/UserInput'
+      responses:
+        '200':
+          description: ID of the created user
+          content:
+            application/json:
+              schema:
+                type: integer
+                format: int64
+    get:
+      summary: Get all users
+      operationId: getUsers
+      responses:
+        '200':
+          description: List of users
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/User'
+
+  /api/users/{id}:
+    parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int64
+    get:
+      summary: Get user by ID
+      operationId: getUserById
+      responses:
+        '200':
+          description: User found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/User'
+    put:
+      summary: Update user
+      operationId: updateUser
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/UserInput'
+      responses:
+        '200':
+          description: Number of updated rows
+          content:
+            application/json:
+              schema:
+                type: integer
+    delete:
+      summary: Delete user
+      operationId: deleteUser
+      responses:
+        '200':
+          description: Number of deleted rows
+          content:
+            application/json:
+              schema:
+                type: integer
+
+components:
+  schemas:
+    User:
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int64
+        username:
+          type: string
+        password:
+          type: string
+        email:
+          type: string
+        createdAt:
+          type: string
+          format: date-time
+    UserInput:
+      type: object
+      properties:
+        username:
+          type: string
+        password:
+          type: string
+        email:
+          type: string
+      required:
+        - username
+        - password
+        - email

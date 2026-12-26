@@ -1,0 +1,15 @@
+*
+!demo/
+!demo/**
+!user-frontend/
+!user-frontend/**
+demo/target/
+demo/.classpath
+demo/.project
+demo/.settings/
+demo/bin/
+user-frontend/node_modules/
+user-frontend/dist/
+user-frontend/.vite/
+demo/src/main/resources/application.yml
+!.gitignore
