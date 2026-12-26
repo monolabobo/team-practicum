@@ -20,7 +20,7 @@ public class UserController {
 
     @GetMapping
     public List<User> list() { return service.list(); }
-
+    // PUT /api/users/{id} - updates user fields and returns rows affected
     @PutMapping("/{id}")
     public int update(@PathVariable Long id, @RequestBody User user) {
         user.setId(id);
